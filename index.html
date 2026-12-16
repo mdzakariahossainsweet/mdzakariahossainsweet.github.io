@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md. Zakaria Hossain | Banking, MIS &amp; People Development Professional</title>
+<meta name="description" content="Md. Zakaria Hossain, Assistant Officer, Sales Governance, Retail Banking Division, City Bank PLC. MIS, performance management, reporting, training and automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+  :root{
+    --bg:#070B14; --bg2:#0C1220; --card:rgba(255,255,255,.04); --stroke:rgba(255,255,255,.09);
+    --text:#E7ECF5; --muted:#8C97AB; --a1:#5EEAD4; --a2:#818CF8; --a3:#F0ABFC;
+    --grad:linear-gradient(120deg,var(--a1),var(--a2) 55%,var(--a3));
+    --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;font-size:16px;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* aurora background */
+  .aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+  .aurora i{position:absolute;border-radius:50%;filter:blur(120px);opacity:.35}
+  .aurora i:nth-child(1){width:620px;height:620px;background:#1E3A8A;top:-200px;left:-160px}
+  .aurora i:nth-child(2){width:520px;height:520px;background:#0F766E;top:30%;right:-200px;opacity:.25}
+  .aurora i:nth-child(3){width:480px;height:480px;background:#6D28D9;bottom:-200px;left:30%;opacity:.22}
+  .grid-bg{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at top,#000 20%,transparent 70%)}
+
+  /* nav */
+  .nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:50;width:min(1120px,calc(100% - 32px));display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 22px;border:1px solid var(--stroke);border-radius:999px;background:rgba(10,15,28,.65);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+  .brand{font-weight:800;font-size:17px;letter-spacing:-.2px}
+  .brand b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .nav ul{display:flex;gap:4px;list-style:none}
+  .nav ul a{display:block;padding:8px 14px;border-radius:999px;font-size:14px;color:var(--muted);font-weight:500;transition:.2s}
+  .nav ul a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+  .nav .cta{padding:9px 18px;border-radius:999px;background:var(--text);color:#0B0F17;font-weight:700;font-size:14px}
+  .menu-btn{display:none;background:none;border:1px solid var(--stroke);color:var(--text);padding:7px 14px;border-radius:999px;font:600 14px var(--font);cursor:pointer}
+
+  /* hero */
+  .hero{padding:150px 0 70px}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border:1px solid var(--stroke);border-radius:999px;background:var(--card);font-size:13px;color:var(--muted);margin-bottom:26px}
+  .pill span{width:8px;height:8px;border-radius:50%;background:var(--a1);box-shadow:0 0 0 4px rgba(94,234,212,.15);margin-left:6px}
+  .hero h1{font-size:clamp(44px,6.4vw,80px);line-height:1.02;letter-spacing:-2.5px;font-weight:800;margin-bottom:22px}
+  .role{font-size:18px;color:#C3CCDB;font-weight:600;margin-bottom:18px}
+  .lead{color:var(--muted);font-size:17px;max-width:560px;margin-bottom:34px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:14px;font-weight:700;font-size:15px;transition:.25s}
+  .btn-p{background:var(--grad);color:#081018}
+  .btn-p:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(129,140,248,.35)}
+  .btn-g{border:1px solid var(--stroke);background:var(--card)}
+  .btn-g:hover{border-color:rgba(255,255,255,.25)}
+  .photo{position:relative;border-radius:28px;padding:1px;background:linear-gradient(160deg,rgba(94,234,212,.6),rgba(129,140,248,.2) 40%,rgba(240,171,252,.5))}
+  .photo img{border-radius:27px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;transform:scaleX(-1)}
+  .photo::after{content:"";position:absolute;inset:20% -10% -10% 10%;background:var(--grad);filter:blur(80px);opacity:.25;z-index:-1}
+  .badge{position:absolute;left:-28px;bottom:36px;padding:14px 18px;border-radius:16px;background:rgba(12,18,32,.85);border:1px solid var(--stroke);backdrop-filter:blur(12px);font-size:13px;color:var(--muted)}
+  .badge b{display:block;color:var(--text);font-size:15px}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+  .stat{padding:24px;border:1px solid var(--stroke);border-radius:20px;background:var(--card)}
+  .stat b{display:block;font-size:34px;font-weight:800;letter-spacing:-1px;line-height:1.1;margin-bottom:6px}
+  .stat span{font-size:13.5px;color:var(--muted)}
+
+  /* sections */
+  section{padding:100px 0}
+  .head{margin-bottom:50px;max-width:720px}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--a1);margin-bottom:12px;display:block}
+  .head h2{font-size:clamp(32px,4vw,46px);line-height:1.12;letter-spacing:-1.4px;font-weight:800}
+  .head p{color:var(--muted);margin-top:14px;font-size:17px}
+  .card{border:1px solid var(--stroke);border-radius:22px;background:var(--card);padding:30px;transition:.3s}
+  .card:hover{border-color:rgba(255,255,255,.18)}
+
+  /* about */
+  .about{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:start}
+  .profile{padding:0;overflow:hidden}
+  .profile img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 20%}
+  .profile dl{padding:22px 24px}
+  .profile dt{font-size:11.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-top:14px}
+  .profile dt:first-child{margin-top:0}
+  .profile dd{font-weight:600;font-size:14.5px}
+  .about-text p{color:#B7C1D1;margin-bottom:18px;font-size:16.5px}
+  .about-text p.big{font-size:23px;line-height:1.5;color:var(--text);font-weight:600;letter-spacing:-.3px}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+  .pillar{padding:22px}
+  .pillar .ic{width:38px;height:38px;border-radius:12px;background:rgba(94,234,212,.1);color:var(--a1);display:grid;place-items:center;font-weight:800;margin-bottom:12px}
+  .pillar h4{font-size:15.5px;margin-bottom:4px}
+  .pillar p{font-size:13.5px;color:var(--muted)}
+
+  /* experience */
+  .xp{display:grid;gap:20px}
+  .job{display:grid;grid-template-columns:220px 1fr;gap:30px;padding:34px}
+  .job .when{font-size:14px;color:var(--muted)}
+  .job .when b{display:block;color:var(--text);font-size:16px;margin-bottom:6px}
+  .now{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;color:#06231F;background:var(--a1)}
+  .job h3{font-size:22px;letter-spacing:-.4px;margin-bottom:4px}
+  .job .org{color:var(--a2);font-weight:600;font-size:15px;margin-bottom:14px}
+  .job p{color:var(--muted);margin-bottom:14px}
+  .job ul{list-style:none;display:grid;gap:10px}
+  .job li{position:relative;padding-left:24px;color:#C3CCDB;font-size:15px}
+  .job li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:2px;background:var(--grad)}
+  .job strong{color:var(--text)}
+
+  /* project */
+  .proj{display:grid;grid-template-columns:1.1fr .9fr;gap:0;padding:0;overflow:hidden}
+  .proj-body{padding:46px}
+  .proj-body h3{font-size:30px;line-height:1.2;letter-spacing:-.8px;margin:6px 0 16px}
+  .proj-body>p{color:var(--muted);margin-bottom:24px}
+  .steps{display:grid;gap:12px}
+  .step{padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid var(--stroke)}
+  .step b{display:block;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--a1);margin-bottom:4px}
+  .step span{font-size:14.5px;color:#C3CCDB}
+  .flow{padding:46px;background:linear-gradient(160deg,rgba(129,140,248,.08),rgba(94,234,212,.04));border-left:1px solid var(--stroke);display:flex;flex-direction:column;justify-content:center;gap:0}
+  .fbox{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start;position:relative;padding-bottom:24px}
+  .fbox:last-of-type{padding-bottom:0}
+  .fbox .n{width:42px;height:42px;border-radius:12px;background:var(--grad);color:#081018;font-weight:800;display:grid;place-items:center;position:relative;z-index:1}
+  .fbox:not(:last-of-type)::before{content:"";position:absolute;left:20px;top:42px;bottom:0;width:2px;background:linear-gradient(var(--a2),transparent)}
+  .fbox b{display:block;font-size:15.5px}
+  .fbox span{font-size:14px;color:var(--muted)}
+  .note{font-size:12.5px;color:#6B7689;margin-top:22px;font-style:italic}
+
+  /* education */
+  .edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .edu .top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+  .flag{font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--stroke);color:var(--muted)}
+  .flag.uk{color:var(--a3);border-color:rgba(240,171,252,.3)}
+  .edu .yr{font-size:13px;color:var(--a1);font-weight:600}
+  .edu h3{font-size:20px;letter-spacing:-.3px;margin-bottom:4px}
+  .edu .inst{font-weight:600}
+  .edu .dept{color:var(--muted);font-size:14.5px}
+  .edu .note2{margin-top:14px;padding-top:14px;border-top:1px dashed var(--stroke);font-size:14px;color:var(--muted)}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .skills h4{font-size:16px;margin-bottom:16px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips span{padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.05);border:1px solid var(--stroke);font-size:13.5px;color:#C3CCDB}
+
+  /* training */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+  .feature{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--stroke);cursor:zoom-in}
+  .feature img{width:100%;height:100%;object-fit:cover;min-height:360px}
+  .feature figcaption{position:absolute;left:16px;bottom:16px;padding:10px 14px;border-radius:12px;background:rgba(7,11,20,.75);backdrop-filter:blur(10px);font-size:13.5px}
+  .tlist{display:grid;gap:12px}
+  .titem{padding:20px 22px}
+  .titem .meta{font-size:12.5px;color:var(--a1);font-weight:600;margin-bottom:4px}
+  .titem h4{font-size:16px;margin-bottom:4px}
+  .titem p{font-size:14px;color:var(--muted)}
+
+  /* network */
+  .net-grid,.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .awards{margin-top:16px}
+  .net .ic{width:46px;height:46px;border-radius:14px;background:var(--grad);color:#081018;display:grid;place-items:center;font-weight:800;font-size:18px;margin-bottom:16px}
+  .net h4,.award h4{font-size:17px;margin-bottom:6px}
+  .net p,.award p{font-size:14.5px;color:var(--muted)}
+  .award{background:linear-gradient(160deg,rgba(240,171,252,.06),transparent)}
+  .award .yr{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--a3);margin-bottom:6px}
+
+  /* vision */
+  .vision-box{border:1px solid var(--stroke);border-radius:30px;padding:60px;background:radial-gradient(circle at 80% 0%,rgba(129,140,248,.18),transparent 50%),radial-gradient(circle at 0% 100%,rgba(94,234,212,.12),transparent 50%),var(--bg2)}
+  .vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .vgrid .card{padding:24px;background:rgba(255,255,255,.03)}
+  .vgrid h4{font-size:15.5px;margin-bottom:6px;color:var(--a1)}
+  .vgrid p{font-size:14px;color:var(--muted)}
+  .quote{font-size:clamp(22px,2.6vw,30px);line-height:1.45;font-weight:600;letter-spacing:-.5px;margin-top:46px;max-width:860px}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:14px}
+  .g{position:relative;border-radius:20px;overflow:hidden;cursor:zoom-in;border:1px solid var(--stroke)}
+  .g img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .g:hover img{transform:scale(1.05)}
+  .g figcaption{position:absolute;inset:auto 0 0 0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(7,11,20,.92));font-size:13.5px;font-weight:600;opacity:.95}
+  .g1{grid-column:span 5;grid-row:span 4}.g2{grid-column:span 7;grid-row:span 2}.g3{grid-column:span 3;grid-row:span 2}
+  .g4{grid-column:span 4;grid-row:span 2}.g5{grid-column:span 5;grid-row:span 3}.g6{grid-column:span 7;grid-row:span 3}
+
+  /* contact */
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:56px;border-radius:30px;border:1px solid var(--stroke);background:var(--card)}
+  .contact p{color:var(--muted);font-size:17px;margin-top:14px}
+  .clist{display:grid;gap:12px}
+  .citem{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:16px;border:1px solid var(--stroke);background:rgba(255,255,255,.03);transition:.25s}
+  a.citem:hover{border-color:var(--a2);transform:translateX(4px)}
+  .citem .ic{width:42px;height:42px;flex:none;border-radius:12px;background:var(--grad);color:#081018;display:grid;place-items:center;font-weight:800;font-size:13px}
+  .citem small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+  .citem b{font-size:15px;word-break:break-all}
+  footer{padding:40px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--stroke);padding-top:28px}
+  footer a{margin-left:18px}
+  footer a:hover{color:var(--text)}
+
+  .lightbox{position:fixed;inset:0;background:rgba(3,6,12,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;z-index:100;padding:30px;cursor:zoom-out}
+  .lightbox.open{display:flex}
+  .lightbox img{max-height:85vh;max-width:92vw;border-radius:16px}
+  .lightbox p{color:var(--muted);font-size:14px}
+
+  .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+  .js .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  @media (max-width:1000px){
+    .hero .wrap,.about,.proj,.two,.contact{grid-template-columns:1fr}
+    .photo{max-width:440px}
+    .stats,.skills,.vgrid{grid-template-columns:repeat(2,1fr)}
+    .net-grid,.awards,.pillars{grid-template-columns:1fr}
+    .job{grid-template-columns:1fr;gap:10px}
+    .flow{border-left:none;border-top:1px solid var(--stroke)}
+    .profile{max-width:360px}
+    .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
+    .g1,.g2,.g3,.g4,.g5,.g6{grid-column:span 1;grid-row:span 1}
+    .g6{grid-column:span 2}
+    .nav ul{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;padding:10px;border-radius:20px;background:rgba(10,15,28,.96);border:1px solid var(--stroke)}
+    .nav ul.open{display:flex}
+    .nav .cta{display:none}
+    .menu-btn{display:block}
+  }
+  @media (max-width:640px){
+    section{padding:70px 0}
+    .stats,.skills,.vgrid,.edu-grid,.gallery{grid-template-columns:1fr}
+    .g6{grid-column:span 1}
+    .proj-body,.flow,.vision-box,.contact{padding:28px}
+    .badge{left:12px}
+  }
+</style>
+</head>
+<body>
+<div class="aurora"><i></i><i></i><i></i></div>
+<div class="grid-bg"></div>
+
+<nav class="nav">
+  <a href="#top" class="brand">Md. Zakaria <b>Hossain</b></a>
+  <ul id="menu">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#project">Project</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#training">Training</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+  </ul>
+  <a href="#contact" class="cta">Contact</a>
+  <button class="menu-btn" aria-label="Open menu">Menu</button>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="rv">
+      <div class="pill"><span></span>Banking Professional</div>
+      <h1>Md. Zakaria<br><span class="grad">Hossain</span></h1>
+      <div class="role">Assistant Officer, Sales Governance &middot; Retail Banking Division, City Bank PLC</div>
+      <p class="lead">I turn performance data into decisions. I combine UK-trained technology skills with hands-on banking operations: executive reporting, workforce training, and automated performance and commission tracking for sales teams.</p>
+      <div class="btns">
+        <a href="#contact" class="btn btn-p">Get in Touch &rarr;</a>
+        <a href="https://www.linkedin.com/in/md-zakaria-hossain-s/" target="_blank" rel="noopener" class="btn btn-g">LinkedIn Profile</a>
+        <a href="assets/cv/Md-Zakaria-Hossain-CV.pdf" target="_blank" rel="noopener" class="btn btn-g">View CV</a>
+        <a href="assets/cv/Md-Zakaria-Hossain-CV.pdf" download="Md-Zakaria-Hossain-CV.pdf" class="btn btn-g">Download CV &darr;</a>
+      </div>
+    </div>
+    <div class="photo rv">
+      <img src="assets/img/hero.jpg" alt="Md. Zakaria Hossain in a navy suit, standing by an office window">
+      <div class="badge"><b>City Bank PLC</b>Sales Governance &middot; RBD</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat rv"><b class="grad">99.9%</b><span>Availability of sales reporting systems &amp; dashboards</span></div>
+      <div class="stat rv"><b class="grad">100%</b><span>Project delivery success as Sr. Software Engineer</span></div>
+      <div class="stat rv"><b class="grad">+25%</b><span>Team productivity after introducing Agile workflows</span></div>
+      <div class="stat rv"><b class="grad">UK + BD</b><span>Academic training in Computing, MIS &amp; Physics</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">About</span><h2>Where banking, technology and people meet</h2></div>
+    <div class="about">
+      <aside class="card profile rv">
+        <img src="assets/img/headshot.jpg" alt="Formal portrait of Md. Zakaria Hossain">
+        <dl>
+          <dt>Current Role</dt><dd>Assistant Officer, Sales Governance, Retail Banking Division, City Bank PLC</dd>
+          <dt>Based in</dt><dd>Dhaka, Bangladesh</dd>
+          <dt>Languages</dt><dd>Bengali (native) &middot; English (advanced, MOI certified) &middot; Hindi (good)</dd>
+          <dt>Career Goal</dt><dd>International development finance</dd>
+        </dl>
+      </aside>
+      <div class="about-text rv">
+        <p class="big">I am a banking professional who brings an analytical, systems-driven approach to performance management and people development.</p>
+        <p>My academic path began in the Department of Physics at Jahangirnagar University, where I developed the quantitative reasoning that underpins my work today. I then completed a BSc &amp; MSc in Computing at the University of Greenwich, London, and I am now pursuing a Master's in Management Information Systems at the University of Dhaka.</p>
+        <p>Before joining banking, I worked as a Senior Software Engineer for a US-based technology company, leading cross-functional teams and delivering every project successfully. At City Bank PLC, I now use those skills inside the Sales Governance function. I build reliable reporting for the Human Resources Division and senior management, train colleagues, and built the Individual Performance Register (IPR), a dynamic commission calculator dashboard for our sales teams.</p>
+        <p>My long-term aspiration is to contribute to multilateral development institutions such as the World Bank Group. There I hope to apply data, technology and human-capital expertise to financial inclusion and sustainable growth.</p>
+        <div class="pillars">
+          <div class="card pillar"><div class="ic">01</div><h4>Data &amp; Reporting</h4><p>Dashboards and MIS that leadership can trust and act on.</p></div>
+          <div class="card pillar"><div class="ic">02</div><h4>Automation</h4><p>Replacing manual target and commission calculations with accurate, repeatable tools.</p></div>
+          <div class="card pillar"><div class="ic">03</div><h4>People Development</h4><p>Training, onboarding and performance support for sales teams.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Professional Experience</span><h2>Career track record</h2></div>
+    <div class="xp">
+      <article class="card job rv">
+        <div class="when"><b>2025 &ndash; Present</b>Dhaka, Bangladesh<br><span class="now">Current</span></div>
+        <div>
+          <h3>Assistant Officer, Sales Governance</h3>
+          <div class="org">City Bank PLC &middot; Retail Banking Division</div>
+          <p>I lead digital transformation initiatives within the Sales Governance function to improve data accessibility, reporting accuracy and alignment with the bank's growth objectives.</p>
+          <ul>
+            <li>Ensure <strong>99.9% availability</strong> of sales reporting systems and dashboards through proactive monitoring, data validation and system maintenance.</li>
+            <li>Create the <strong>Annual Objective / Key Performance Indicator (KPI) Setting Forms</strong> for the <strong>Performance Management Program (PMP)</strong>, and prepare individual team achievement reports for the <strong>Human Resources Division and senior management</strong>, supporting data-driven decisions.</li>
+            <li>Designed the <strong>Individual Performance Register (IPR)</strong>, a dynamic commission calculator dashboard for the sales employees, along with the <strong>daily asset disbursement report, card reports and FD/DPS reports</strong>.</li>
+            <li>Deliver and coordinate <strong>training sessions</strong> for sales staff, and support HR processes for onboarding, performance tracking and employee engagement.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="card job rv">
+        <div class="when"><b>2023 &ndash; May 2025</b>Ozone Park, New York, USA</div>
+        <div>
+          <h3>Senior Software Engineer</h3>
+          <div class="org">BD Global Technology LLC</div>
+          <p>I drove innovation and operational excellence in software development by leading cross-functional teams to deliver scalable, client-focused solutions.</p>
+          <ul>
+            <li>Directed full-cycle software development, achieving <strong>100% project delivery success</strong>.</li>
+            <li>Introduced Agile workflows that improved <strong>team productivity by 25%</strong>.</li>
+            <li>Designed scalable systems that supported seamless user experiences, mainly in Python (Django) and PHP.</li>
+            <li>Coordinated global project delivery across time zones with international stakeholders.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="project">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Featured Project</span><h2>Bringing automation to sales performance management</h2></div>
+    <div class="card proj rv">
+      <div class="proj-body">
+        <span class="kicker">Case Study &middot; City Bank PLC</span>
+        <h3>Individual Performance Register (IPR): Dynamic Commission Calculator Dashboard</h3>
+        <p>Calculating each sales employee's target achievement and commission used to be manual and time-consuming, and errors were common. I built the IPR, a dynamic dashboard that does the work consistently and gives supervisors, HR and staff a clear view of performance and earnings.</p>
+        <div class="steps">
+          <div class="step"><b>Challenge</b><span>Manual, spreadsheet-heavy calculation of target achievement and commission across many employees, teams and products.</span></div>
+          <div class="step"><b>Approach</b><span>Standardised the data inputs, encoded the target, achievement and commission rules, and automated the calculation and reporting in a dynamic dashboard using my programming and database skills.</span></div>
+          <div class="step"><b>Outcome</b><span>Faster, more accurate and transparent performance tracking. Supervisors can coach earlier, and employees can see exactly where they stand.</span></div>
+        </div>
+      </div>
+      <div class="flow">
+        <div class="fbox"><div class="n">1</div><div><b>Data Collection</b><span>Loan disbursement &amp; sales data per employee</span></div></div>
+        <div class="fbox"><div class="n">2</div><div><b>Validation</b><span>Cleansing, de-duplication &amp; rule checks, used to issue individual employee target letters and counseling letters for HR</span></div></div>
+        <div class="fbox"><div class="n">3</div><div><b>Calculation Engine</b><span>Target vs. achievement &amp; dynamic commission, by product &amp; period</span></div></div>
+        <div class="fbox"><div class="n">4</div><div><b>Reporting</b><span>Employee scorecards &amp; team summaries for all teams: Multi Product Region-1, 2 &amp; 3, Home Loan, Auto Loan, Bancassurance and Liability Sales Region-1</span></div></div>
+        <p class="note">The workflow is shown here as an illustration. No confidential bank data is displayed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Education</span><h2>An interdisciplinary academic foundation</h2><p>My studies span physical science, computing and management information systems, across Bangladesh and the United Kingdom.</p></div>
+    <div class="edu-grid">
+      <div class="card edu rv"><div class="top"><span class="yr">2025 &ndash; Present &middot; In Progress</span><span class="flag">Bangladesh</span></div><h3>Master of Professional MIS (MPMIS)</h3><div class="inst">University of Dhaka</div><div class="dept">Department of Management Information Systems</div><div class="note2">I am deepening my expertise in information systems strategy, data management and decision support for organisations.</div></div>
+      <div class="card edu rv"><div class="top"><span class="yr">Completed 2023</span><span class="flag uk">United Kingdom</span></div><h3>BSc &amp; MSc in Computing</h3><div class="inst">University of Greenwich, London</div><div class="dept">School of Computing &amp; Mathematical Sciences</div><div class="note2">This programme gave me advanced training in software engineering, databases, network security and project management, in an international academic environment.</div></div>
+      <div class="card edu rv"><div class="top"><span class="yr">Completed 2020</span><span class="flag uk">United Kingdom</span></div><h3>Diploma in Computing</h3><div class="inst">NCC Education, UK</div><div class="dept">Delivered via Daffodil International Academy (DIA), Dhaka</div><div class="note2">This was my pathway into UK higher education. I received the Appreciation Award from the DIA Programming Club.</div></div>
+      <div class="card edu rv"><div class="top"><span class="yr">Undergraduate Studies</span><span class="flag">Bangladesh</span></div><h3>Physics</h3><div class="inst">Jahangirnagar University</div><div class="dept">Department of Physics, Savar, Dhaka</div><div class="note2">This is where my analytical and quantitative foundation began. I was also an active volunteer with BADHON, the voluntary blood donors' organisation at JU.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Core Competencies</span><h2>Skills I bring to the table</h2></div>
+    <div class="skills">
+      <div class="card rv"><h4>Banking &amp; Governance</h4><div class="chips"><span>Sales governance &amp; MIS</span><span>Target &amp; commission tracking</span><span>Executive reporting</span><span>Performance analytics</span><span>Operational excellence</span></div></div>
+      <div class="card rv"><h4>People &amp; HR</h4><div class="chips"><span>Training delivery</span><span>Employee performance support</span><span>Onboarding &amp; engagement</span><span>Stakeholder management</span><span>Customer service excellence</span></div></div>
+      <div class="card rv"><h4>Technology</h4><div class="chips"><span>Python &amp; PHP</span><span>SQL &amp; database management</span><span>Django, OpenCV, C# (.NET)</span><span>Network security &amp; encryption</span><span>Process automation</span></div></div>
+      <div class="card rv"><h4>Tools &amp; Leadership</h4><div class="chips"><span>Advanced Microsoft Excel</span><span>PowerPoint &amp; Word</span><span>Adobe Illustrator</span><span>Agile project management</span><span>Global project coordination</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="training">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Training &amp; Certifications</span><h2>Always learning, always sharing</h2></div>
+    <div class="two">
+      <figure class="feature rv" data-lb><img src="assets/img/training-group.jpg" alt="Training cohort group photo at City Bank PLC" loading="lazy"><figcaption>With a training cohort at City Bank PLC</figcaption></figure>
+      <div class="tlist">
+        <div class="card titem rv"><div class="meta">City Bank PLC</div><h4>City Foundation Program</h4><p>I completed the bank's foundation programme under the City Bank Knowledge Development Initiative and received a Certificate of Participation.</p></div>
+        <div class="card titem rv"><div class="meta">City Bank PLC &middot; Ongoing</div><h4>Training Delivery &amp; Facilitation</h4><p>I conduct and support training for sales employees on reporting, target achievement and professional conduct.</p></div>
+        <div class="card titem rv"><div class="meta">SEIP &middot; BACCO-FIFOTech &middot; 2023 &middot; 3 months</div><h4>Workplace Skills Development Academy (WSDA)</h4><p>Workplace professionalism, communication and productivity skills.</p></div>
+        <div class="card titem rv"><div class="meta">SEIP &middot; BACCO-FIFOTech &middot; 2023 &middot; 3 months</div><h4>Professional Customer Service</h4><p>Service excellence, client handling and quality standards.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="network">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Network &amp; Affiliations</span><h2>Building relationships across the industry</h2><p>I maintain active professional relationships across Bangladesh's banking sector and with academic alumni communities.</p></div>
+    <div class="net-grid">
+      <div class="card net rv"><div class="ic">B</div><h4>Bankers Club of Bangladesh</h4><p>I am connected with senior bankers and industry leaders through the Bankers Club, a platform for collaboration and professional development in the banking community.</p></div>
+      <div class="card net rv"><div class="ic">J</div><h4>Jahangirnagar University Alumni</h4><p>I take part in JU alumni and career events that connect current students with professionals across the banking and corporate sectors.</p></div>
+      <div class="card net rv"><div class="ic">G</div><h4>University of Greenwich Alumni</h4><p>Through the Greenwich alumni community, I am part of an international network of computing and technology graduates.</p></div>
+    </div>
+    <div class="awards">
+      <div class="card award rv"><div class="yr">February 2023</div><h4>Appreciation Award</h4><p>DIA Programming Club, Daffodil International Academy</p></div>
+      <div class="card award rv"><div class="yr">April 2018</div><h4>Best Customer Service</h4><p>BEECO, Bashundhara R/A, Dhaka</p></div>
+      <div class="card award rv"><div class="yr">December 2015</div><h4>Volunteer Recognition</h4><p>BADHON, Jahangirnagar University</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="vision">
+  <div class="wrap">
+    <div class="vision-box rv">
+      <div class="head"><span class="kicker">Career Vision</span><h2>Towards international <span class="grad">development</span></h2><p>I aim to grow into a role with a multilateral development institution such as the World Bank Group, IFC or ADB, where finance, data and people come together for impact.</p></div>
+      <div class="vgrid">
+        <div class="card"><h4>Financial Inclusion</h4><p>Expanding access to credit and banking services for underserved communities.</p></div>
+        <div class="card"><h4>Human Capital</h4><p>Strengthening workforce capability through training and performance systems.</p></div>
+        <div class="card"><h4>Digital Transformation</h4><p>Modernising institutions with reliable data, MIS and automation.</p></div>
+        <div class="card"><h4>Evidence-Based Policy</h4><p>Using analytics to inform decisions and measure development outcomes.</p></div>
+      </div>
+      <blockquote class="quote">&ldquo;Reliable data and capable people are the foundation of every strong institution. I want to help build both, at scale.&rdquo;</blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Gallery</span><h2>Moments from my professional journey</h2></div>
+    <div class="gallery">
+      <figure class="g g1 rv" data-lb><img src="assets/img/with-hr-head.jpg" alt="With the Head of HR at City Bank PLC" style="object-position:center 40%" loading="lazy"><figcaption>With the Head of HR, City Bank PLC</figcaption></figure>
+      <figure class="g g2 rv" data-lb><img src="assets/img/foundation-certificate.jpg" alt="Receiving the City Foundation Program certificate" loading="lazy"><figcaption>Receiving the City Foundation Program certificate</figcaption></figure>
+      <figure class="g g3 rv" data-lb><img src="assets/img/salesperson-day-2026.jpg" alt="Celebrating Salesperson Day 2026 at City Bank" style="object-position:center 30%" loading="lazy"><figcaption>Celebrating Salesperson Day 2026</figcaption></figure>
+      <figure class="g g4 rv" data-lb><img src="assets/img/career-seminar.jpg" alt="With senior bankers after a banking career seminar" loading="lazy"><figcaption>With senior bankers after a banking career seminar</figcaption></figure>
+      <figure class="g g5 rv" data-lb><img src="assets/img/training-session.jpg" alt="Code of conduct training session at City Bank" loading="lazy"><figcaption>Training session on professional conduct</figcaption></figure>
+      <figure class="g g6 rv" data-lb><img src="assets/img/training-group.jpg" alt="Training cohort at City Bank PLC" style="object-position:center 45%" loading="lazy"><figcaption>Training cohort, City Bank PLC</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact rv">
+      <div>
+        <span class="kicker">Contact</span>
+        <div class="head" style="margin:0"><h2>Let's <span class="grad">connect</span></h2></div>
+        <p>I welcome conversations about banking, MIS and automation, people development, and opportunities in international development. References are available on request.</p>
+      </div>
+      <div class="clist">
+        <a class="citem" href="mailto:zakaria.hossain@citybankplc.com"><span class="ic">@</span><span><small>Email</small><b>zakaria.hossain@citybankplc.com</b></span></a>
+        <a class="citem" href="https://www.linkedin.com/in/md-zakaria-hossain-s/" target="_blank" rel="noopener"><span class="ic">in</span><span><small>LinkedIn</small><b>linkedin.com/in/md-zakaria-hossain-s</b></span></a>
+        <div class="citem"><span class="ic">BD</span><span><small>Location</small><b>Tejgaon, Dhaka, Bangladesh</b></span></div>
+        <div class="citem"><span class="ic">CV</span><span><small>Curriculum Vitae</small><b><a href="assets/cv/Md-Zakaria-Hossain-CV.pdf" target="_blank" rel="noopener" style="color:var(--a1)">View CV</a> &nbsp;&middot;&nbsp; <a href="assets/cv/Md-Zakaria-Hossain-CV.pdf" download="Md-Zakaria-Hossain-CV.pdf" style="color:var(--a1)">Download CV</a></b></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr"></span> Md. Zakaria Hossain. All rights reserved.</span>
+    <span><a href="https://www.linkedin.com/in/md-zakaria-hossain-s/" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/Zakaria00186475" target="_blank" rel="noopener">X / Twitter</a></span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lb"><img alt=""><p></p></div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const menu = document.getElementById('menu');
+  document.querySelector('.menu-btn').addEventListener('click', () => menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  const lb = document.getElementById('lb');
+  document.querySelectorAll('[data-lb]').forEach(f => f.addEventListener('click', () => {
+    const img = f.querySelector('img'), cap = f.querySelector('figcaption');
+    lb.querySelector('img').src = img.src; lb.querySelector('img').alt = img.alt;
+    lb.querySelector('p').textContent = cap ? cap.textContent : img.alt;
+    lb.classList.add('open');
+  }));
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
